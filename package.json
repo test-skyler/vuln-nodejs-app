@@ -13,13 +13,13 @@
     "libxmljs": "^0.19.7",
     "md5": "^2.3.0",
     "mongodb": "^4.3.1",
-    "mysql2": "^2.3.3",
+    "mysql2": "^3.25.0",
     "node-2fa": "^2.0.3",
     "node-serialize": "^0.0.4",
     "pg": "^8.7.1",
     "request": "^2.88.2",
     "sequelize": "^6.12.5",
-    "socket.io": "2.3.0",
+    "socket.io": "4.8.0",
     "x-xss-protection": "^2.0.0"
   },
   "scripts": {
